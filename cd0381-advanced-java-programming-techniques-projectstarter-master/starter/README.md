@@ -1,0 +1,1 @@
+"Developed a parallel web crawler in Java to improve UdaciSearch's SEO analysis by leveraging multi-core architectures, increasing crawler throughput and visiting more web pages than the legacy single-threaded implementation. Measured performance gains to demonstrate the efficiency of the multi-threaded approach."
